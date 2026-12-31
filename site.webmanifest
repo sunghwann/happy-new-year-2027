@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "2027 붉은 양",
+  "short_name": "붉은 양",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f9f4ed",
+  "theme_color": "#f9f4ed",
+  "icons": [
+    {
+      "src": "ram-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "ram-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
